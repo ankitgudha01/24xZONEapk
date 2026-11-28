@@ -1,0 +1,6 @@
+{
+  "name": "24XZoneApk",
+  "description": "Discover. Download. Enjoy. A modern Android APK marketplace with instant search, verified package inspection, download tracking, and a secure admin publishing console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
